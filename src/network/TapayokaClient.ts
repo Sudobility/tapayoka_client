@@ -26,6 +26,7 @@ import type {
   VendorOfferingUpdateRequest,
   VendorDeviceCreateRequest,
   VendorDeviceUpdateRequest,
+  DeviceTestCommandRequest,
   VendorDeviceSlot,
   VendorDeviceSlotCreateRequest,
   VendorDeviceSlotUpdateRequest,
@@ -749,6 +750,31 @@ export class TapayokaClient {
     );
     if (!response.ok || !response.data) {
       throw handleApiError(response, 'update vendor device');
+    }
+    return response.data;
+  }
+
+  /**
+   * Mint a server-signed press-and-hold device-test command for a single pin.
+   * `state:"on"` holds the pin, `state:"off"` releases it. The returned
+   * `pi` is a signed EXECUTE command the caller relays to the device over BLE.
+   */
+  async sendDeviceTestCommand(
+    entitySlug: string,
+    walletAddress: string,
+    data: DeviceTestCommandRequest,
+    token: FirebaseIdToken
+  ): Promise<PiApiResponse<VendorDevice>> {
+    const headers = createAuthHeaders(token);
+    const response = await this.networkClient.post<PiApiResponse<VendorDevice>>(
+      this.entityUrl(entitySlug, `devices/${walletAddress}/test-command`),
+      data,
+      {
+        headers,
+      }
+    );
+    if (!response.ok || !response.data) {
+      throw handleApiError(response, 'send device test command');
     }
     return response.data;
   }

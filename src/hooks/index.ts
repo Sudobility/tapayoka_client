@@ -16,5 +16,6 @@ export { useVendorDeviceSlots } from './useVendorDeviceSlots';
 export { useMe } from './useMe';
 export { useDeviceSetup } from './useDeviceSetup';
 export type { ServerSetupPayload } from './useDeviceSetup';
+export { useDeviceTest } from './useDeviceTest';
 export { useTos } from './useTos';
 export type { UseTosReturn } from './useTos';
