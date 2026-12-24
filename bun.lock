@@ -6,8 +6,8 @@
       "name": "@sudobility/tapayoka_client",
       "devDependencies": {
         "@eslint/js": "~10.0.1",
-        "@sudobility/tapayoka_types": "^0.0.72",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/tapayoka_types": "^0.0.73",
+        "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": "~5.104.5",
         "@types/react": "~19.3.0",
         "@typescript-eslint/eslint-plugin": "~8.72.0",
@@ -21,8 +21,8 @@
         "vitest": "~4.1.12",
       },
       "peerDependencies": {
-        "@sudobility/tapayoka_types": "^0.0.72",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/tapayoka_types": "^0.0.73",
+        "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": ">=5.0.0",
         "react": ">=18.0.0",
       },
@@ -105,9 +105,9 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/tapayoka_types": ["@sudobility/tapayoka_types@0.0.72", "https://npm.pkg.github.com/download/@sudobility/tapayoka_types/0.0.72/cd6de04e7304d6894c6ceb47e525a5fa9df0254c", { "peerDependencies": { "@sudobility/types": "^1.11.2" } }, "sha512-CJNv28dJNBxXmBV8FvF8TkpxkpnY0gBoar8DyqvA4fjvPM+wI7Tr4OH73j5lA+Y8gsTIxWQcXuRB1EHwZYGwvA=="],
+    "@sudobility/tapayoka_types": ["@sudobility/tapayoka_types@0.0.73", "https://npm.pkg.github.com/download/@sudobility/tapayoka_types/0.0.73/35bf2c82804fb88bf652307c67a79dd503dde042", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-P4n5mzL/ZEWcypkbqspF611PFfz2rkXXqg2P5DP+6+UCUoEWQHevCHTjeN6TMEw09wDUNXFBWbmZnWaHuTaiQQ=="],
 
-    "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
+    "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
     "@tanstack/query-core": ["@tanstack/query-core@5.104.5", "", {}, "sha512-Q94gI8Opd+CbdVNOdj8ZCyV8WqLYitrDq1t96Xc8WZT6lY0r5iRnJLXYDxMex7EEf2v+mXvn4FcjaBKSxXZQ9A=="],
 
